@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- SEO tag: helps the page work on different screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO tag: page title shown in browser and search results -->
+    <title>Supply Chain Analytics Practice Page</title>
+
+    <!-- SEO tag: short page description for search engines -->
+    <meta name="description"
+        content="A beginner web development practice page about supply chain analytics using HTML, CSS, and JavaScript.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="#about">About</a>
+        <a href="#html-tags">HTML Tags</a>
+        <a href="#seo-tags">SEO Tags</a>
+        <a href="#grid">Grid</a>
+        <a href="#box-model">Box Model</a>
+        <a href="#font-sizes">Font Sizes</a>
+        <a href="#positioning">Positioning</a>
+    </nav>
+
+    <main>
+        <header class="main-header">
+            <h1>Supply Chain Analytics Practice Page</h1>
+            <p>
+                This page is a beginner HTML, CSS, and JavaScript practice project.
+                I chose a supply chain topic because it connects with my work experience in procurement,
+                inventory planning, and business reporting.
+            </p>
+
+            <button id="tipButton">Show a Supply Chain Tip</button>
+            <p id="tipText"></p>
+        </header>
+
+        <section id="about">
+            <h2>1. About This Page</h2>
+            <p>
+                This page uses basic web development concepts to organize simple supply chain information.
+                It includes a navbar, sections, lists, a 3x3 layout, CSS box model examples,
+                font size examples, positioning examples, and a footer.
+            </p>
+        </section>
+
+        <section id="html-tags">
+            <h2>2. Ten Useful HTML Tags</h2>
+            <p>
+                These are 10 useful HTML tags for building a simple business or reporting webpage.
+            </p>
+
+            <ul>
+                <li><strong>div</strong> - groups content into blocks.</li>
+                <li><strong>span</strong> - styles small pieces of text in a line.</li>
+                <li><strong>h1</strong> - shows the main page title.</li>
+                <li><strong>h2</strong> - shows section titles.</li>
+                <li><strong>p</strong> - writes paragraphs and explanations.</li>
+                <li><strong>ul</strong> - creates an unordered list.</li>
+                <li><strong>li</strong> - creates each list item.</li>
+                <li><strong>a</strong> - creates links.</li>
+                <li><strong>section</strong> - separates topics on the page.</li>
+                <li><strong>footer</strong> - creates the bottom part of the page.</li>
+            </ul>
+        </section>
+
+        <section id="seo-tags">
+            <h2>3. Important Header and SEO Tags</h2>
+            <p>
+                SEO means Search Engine Optimization. These tags help users and search engines understand
+                the page content and structure.
+            </p>
+
+            <ul>
+                <li><strong>title</strong> - gives the webpage a clear title.</li>
+                <li><strong>meta description</strong> - provides a short summary of the page.</li>
+                <li><strong>meta viewport</strong> - helps the page display correctly on different devices.</li>
+                <li><strong>h1</strong> - identifies the main topic of the page.</li>
+                <li><strong>h2</strong> - organizes important sections.</li>
+                <li><strong>h3</strong> - organizes smaller subtopics inside a section.</li>
+            </ul>
+        </section>
+
+        <section id="grid">
+            <h2>4. 3x3 Layout Without Table or CSS</h2>
+            <p>
+                The layout below uses only divs and spans. It does not use table or CSS.
+            </p>
+
+            <div>
+                <span>Demand | </span><span>Inventory | </span><span>Supplier</span>
+            </div>
+            <div>
+                <span>Forecast | </span><span>Replenishment | </span><span>Lead Time</span>
+            </div>
+            <div>
+                <span>Stockout Risk | </span><span>Overstock Risk | </span><span>Margin</span>
+            </div>
+        </section>
+
+        <section id="box-model">
+            <h2>5. CSS Box Model Gallery</h2>
+            <p>
+                The CSS box model includes content, padding, border, and margin.
+                In the examples below, each box has the same content area, but different
+                padding, margin, or border values.
+            </p>
+
+            <p>
+                Content is the text area. Padding is the space inside the border.
+                Border wraps the content and padding. Margin is the space outside the border.
+            </p>
+
+            <div class="box-gallery">
+                <div class="box-row">
+                    <div class="box-card padding-zero">Padding 0px</div>
+                    <div class="box-card padding-five">Padding 5px</div>
+                    <div class="box-card padding-ten">Padding 10px</div>
+                </div>
+
+                <div class="box-row">
+                    <div class="box-card margin-zero">Margin 0px</div>
+                    <div class="box-card margin-five">Margin 5px</div>
+                    <div class="box-card margin-ten">Margin 10px</div>
+                </div>
+
+                <div class="box-row">
+                    <div class="box-card border-one">Border 1px</div>
+                    <div class="box-card border-three">Border 3px</div>
+                    <div class="box-card border-five">Border 5px</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="font-sizes">
+            <h2>6. Font Size Examples</h2>
+            <p>
+                The list below uses the same type of text with 6 different font sizes.
+                It uses inline styling and includes both absolute and relative units.
+            </p>
+
+            <ul>
+                <li style="font-size: 12px;">Inventory risk should be reviewed weekly. 12px is useful for small labels.
+                </li>
+                <li style="font-size: 16px;">Inventory risk should be reviewed weekly. 16px is useful for normal body
+                    text.</li>
+                <li style="font-size: 1rem;">Inventory risk should be reviewed weekly. 1rem is useful for consistent
+                    page text.</li>
+                <li style="font-size: 1.25em;">Inventory risk should be reviewed weekly. 1.25em is useful when text size
+                    depends on the parent element.</li>
+                <li style="font-size: 120%;">Inventory risk should be reviewed weekly. 120% is useful for scalable text.
+                </li>
+                <li style="font-size: 1.5rem;">Inventory risk should be reviewed weekly. 1.5rem is useful for a larger
+                    section subtitle or important note.</li>
+            </ul>
+        </section>
+
+        <section id="positioning">
+            <h2>7. CSS Positioning Examples</h2>
+            <p>
+                This section uses four positioning options: static, relative, absolute, and sticky.
+                The footer uses fixed positioning to stay at the bottom of the screen.
+            </p>
+
+            <div class="position-area">
+                <div class="static-box">
+                    Static: This follows the normal page flow.
+                </div>
+
+                <div class="relative-box">
+                    Relative: This is moved slightly from its normal position.
+                </div>
+
+                <div class="absolute-container">
+                    Absolute parent container
+                    <div class="absolute-box">
+                        Absolute: Risk Label
+                    </div>
+                </div>
+
+                <div class="sticky-box">
+                    Sticky: This can stay visible while scrolling inside its area.
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Web Development Practice Assignment-Topic Supply chain</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
